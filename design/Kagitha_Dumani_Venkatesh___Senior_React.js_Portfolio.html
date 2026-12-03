@@ -1,0 +1,1405 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kagitha Dumani Venkatesh — Senior React.js Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="73ed35deb3c280cb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#080B12',
+        'surface-container-low': '#0C101A',
+        'surface-container': '#101522',
+        'surface-container-high': '#171D2E',
+        'surface-container-highest': '#1F263B',
+        'on-surface': '#F5F7FF',
+        'on-surface-variant': '#A7ABBA',
+        'outline': '#424753',
+        'outline-variant': '#2C303C',
+        'electric-blue': '#4F8CFF',
+        'violet-accent': '#916BFF',
+        'cyan-highlight': '#42D9FF',
+        'primary': '#4F8CFF',
+        'on-primary': '#001A43',
+        'primary-container': '#002D6C',
+        'on-primary-container': '#D9E2FF',
+        'secondary': '#916BFF',
+        'on-secondary': '#080B12',
+        'secondary-container': '#380094',
+        'on-secondary-container': '#E8DDFF',
+        'tertiary': '#42D9FF',
+        'on-tertiary': '#001F27',
+        'tertiary-container': '#003642',
+        'on-tertiary-container': '#B2EBFF',
+        'success': '#34D399',
+        'on-success': '#022C22',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'error': '#FF5449',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Source Code Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro': '150ms',
+        'reveal': '500ms',
+        'showcase': '350ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'reveal': '0ms',
+        'showcase': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'cubic-bezier(0.2, 0, 0, 1)',
+        'reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'showcase': 'cubic-bezier(0.25, 1, 0.5, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    /* Ambient architectural grid & subtle lighting */
+    .bg-grid-pattern {
+      background-image:
+        linear-gradient(to right, rgba(66, 71, 83, 0.14) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(66, 71, 83, 0.14) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    .hero-glow {
+      background:
+        radial-gradient(600px circle at 75% 25%, rgba(79, 140, 255, 0.14), transparent 60%),
+        radial-gradient(500px circle at 20% 70%, rgba(145, 107, 255, 0.10), transparent 60%);
+    }
+
+    .contact-glow {
+      background:
+        radial-gradient(560px circle at 80% 50%, rgba(79, 140, 255, 0.12), transparent 60%),
+        radial-gradient(480px circle at 15% 30%, rgba(66, 217, 255, 0.08), transparent 60%);
+    }
+
+    /* Scroll reveal animations (visible by default for static/canvas renders; animated via WAAPI on scroll) */
+    .reveal-on-scroll {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Subtle floating animation for desktop hero badges */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+    .animate-float-delayed {
+      animation: floatSlow 7s ease-in-out 1.5s infinite;
+    }
+
+    /* Active nav indicator */
+    .nav-link.active {
+      color: #42D9FF;
+    }
+    .nav-link.active::after {
+      width: 100%;
+    }
+    .nav-link::after {
+      content: '';
+      display: block;
+      width: 0;
+      height: 2px;
+      background: #42D9FF;
+      transition: width 200ms cubic-bezier(0.2, 0, 0, 1);
+      margin-top: 2px;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      .reveal-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .animate-float-slow,
+      .animate-float-delayed {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-electric-blue selection:text-on-primary">
+  <div class="min-h-screen flex flex-col overflow-x-hidden relative">
+
+    <!-- Subtle Custom Cursor Spotlight (Desktop pointer only) -->
+    <div id="cursor-glow" class="pointer-events-none fixed inset-0 z-10 hidden lg:block opacity-0 transition-opacity duration-showcase" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-colors duration-showcase ease-showcase border-b border-transparent">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+        <!-- Left: Personal Logo / VK Monogram -->
+        <a href="#home" class="inline-flex items-center gap-3 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-highlight rounded">
+          <div class="w-10 h-10 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center group-hover:border-electric-blue transition-colors duration-micro">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 6L8.5 18L13 6" stroke="#4F8CFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M14.5 6V18M14.5 12L20 6M16.5 10L20 18" stroke="#42D9FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <div class="hidden sm:flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-none">Venkatesh</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Senior React.js Dev</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7">
+          <a href="#home" class="nav-link active font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-micro py-1">Home</a>
+          <a href="#about" class="nav-link font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-micro py-1">About</a>
+          <a href="#skills" class="nav-link font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-micro py-1">Skills</a>
+          <a href="#experience" class="nav-link font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-micro py-1">Experience</a>
+          <a href="#projects" class="nav-link font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-micro py-1">Projects</a>
+          <a href="#contact" class="nav-link font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-micro py-1">Contact</a>
+        </nav>
+
+        <!-- Right: CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-body text-label-lg whitespace-nowrap shrink-0 transition-transform duration-micro ease-micro hover:-translate-y-0.5 hover:bg-cyan-highlight hover:text-on-tertiary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-highlight">
+            <span data-design-text-token="label-lg">Let&#39;s Talk</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </a>
+
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container text-on-surface border border-outline-variant transition-colors duration-micro ease-micro hover:border-electric-blue hover:text-cyan-highlight">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden bg-surface-container-low/95 backdrop-blur-xl border-b border-outline-variant">
+        <nav aria-label="Mobile navigation" class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1">
+          <a href="#home" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded bg-surface-container text-on-surface font-body text-body-md">Home <span class="material-symbols-outlined text-body-md text-cyan-highlight" aria-hidden="true">chevron_right</span></a>
+          <a href="#about" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-body text-body-md">About <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span></a>
+          <a href="#skills" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-body text-body-md">Skills <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span></a>
+          <a href="#experience" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-body text-body-md">Experience <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span></a>
+          <a href="#projects" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-body text-body-md">Projects <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span></a>
+          <a href="#contact" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-body text-body-md">Contact <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span></a>
+          <div class="pt-3">
+            <a href="#contact" class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-body text-label-lg">
+              <span>Let&#39;s Talk</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO SECTION -->
+      <section id="home" class="relative pt-24 pb-16 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 bg-grid-pattern hero-glow border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Column: Typography & CTAs -->
+            <div class="lg:col-span-7 flex flex-col items-center text-center lg:items-start lg:text-left gap-6">
+              <!-- Professional Badge -->
+              <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-2 rounded-full bg-surface-container border border-outline-variant px-4 py-1.5 font-label text-label-md text-cyan-highlight">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">terminal</span>
+                <span data-design-text-token="label-md">Senior React.js Developer · Hyderabad, India</span>
+              </div>
+
+              <!-- Name & Main Headline -->
+              <div class="flex flex-col gap-3">
+                <p data-design-text-token="title-lg" class="font-title text-title-md sm:text-title-lg text-electric-blue">
+                  Kagitha Dumani Venkatesh
+                </p>
+                <h1 class="font-headline text-display-xl-mobile sm:text-display-lg lg:text-display-xl text-on-surface text-balance">
+                  Building Digital Experiences That Make an Impact.
+                </h1>
+              </div>
+
+              <!-- Supporting Text -->
+              <p data-design-text-token="body-lg" class="font-body text-body-md sm:text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                6+ years of crafting scalable, responsive, and high-performance web experiences with modern frontend technologies.
+              </p>
+
+              <!-- CTA Buttons -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto pt-2">
+                <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-body text-label-lg whitespace-nowrap shrink-0 transition-transform duration-micro ease-micro hover:-translate-y-0.5 hover:bg-cyan-highlight hover:text-on-tertiary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-highlight">
+                  <span data-design-text-token="label-lg">Explore My Work</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full bg-surface-container-high text-on-surface border border-outline-variant px-6 py-3 font-body text-label-lg whitespace-nowrap shrink-0 transition-colors duration-micro ease-micro hover:border-electric-blue hover:bg-surface-container-highest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-electric-blue">
+                  <span data-design-text-token="label-lg">Let&#39;s Connect</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                </a>
+              </div>
+
+              <!-- Core Stack Strip -->
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-4">
+                <span class="rounded-full bg-surface-container border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface-variant">React.js</span>
+                <span class="rounded-full bg-surface-container border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface-variant">TypeScript</span>
+                <span class="rounded-full bg-surface-container border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface-variant">Redux Toolkit</span>
+                <span class="rounded-full bg-surface-container border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface-variant">Socket.IO</span>
+                <span class="rounded-full bg-surface-container border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface-variant">Konva.js</span>
+              </div>
+            </div>
+
+            <!-- Right Column: 3D-Inspired Visual & Interactive Tilt Frame -->
+            <div class="lg:col-span-5 relative flex justify-center">
+              <div id="hero-tilt-card" class="relative w-full max-w-md lg:max-w-none rounded-xl bg-surface-container border border-outline-variant p-3 transition-transform duration-showcase ease-showcase">
+                <div class="relative overflow-hidden rounded-lg aspect-square bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAFbciTypK2wq6yBqzqpmX7QDZZYxLJWcLS1eowdur6OiIyt8P6_UvjrXplmvdqUML-TXspj49rNk12b8nEOVIuHsjrTnGdQF8uGBxf2mfXDca4pwTUhtntXR9O8Hghs5igLK01WgMo5cKwgDG2kQU9K73j4mvRNVJhIZj0hZyssa_rq8t6U_g-QyPZsED9A1631uhf1ckVWdLIbol0jzCCh_WmLFIZ4cErjSuFnI8bEmJOsXhwUaQ42j0" alt="Abstract 3D geometric architecture representing modular frontend engineering" class="w-full h-full object-cover" data-stitch-original-src="0257d29977a8a0da===../../images/hero_abstract_3d.jpg">
+                  <!-- Subtle bottom caption bar -->
+                  <div class="absolute inset-x-3 bottom-3 rounded-md bg-surface/85 backdrop-blur-md border border-outline-variant px-4 py-3 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-cyan-highlight text-title-lg" aria-hidden="true">architecture</span>
+                      <div>
+                        <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Frontend Architecture</p>
+                        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Component Systems · Performance</p>
+                      </div>
+                    </div>
+                    <span class="rounded-full bg-primary-container text-on-primary-container px-2.5 py-1 font-label text-label-sm">6+ Yrs</span>
+                  </div>
+                </div>
+
+                <!-- Floating Technical Badges (Desktop) -->
+                <div class="hidden xl:flex items-center gap-2 absolute -top-4 -right-4 rounded-full bg-surface-container-high border border-electric-blue px-4 py-2 shadow-lg animate-float-slow">
+                  <span class="material-symbols-outlined text-electric-blue text-body-md" aria-hidden="true">speed</span>
+                  <span class="font-label text-label-sm text-on-surface">Lazy Loading &amp; Memoization</span>
+                </div>
+                <div class="hidden xl:flex items-center gap-2 absolute -left-6 top-1/3 rounded-full bg-surface-container-high border border-violet-accent px-4 py-2 shadow-lg animate-float-delayed">
+                  <span class="material-symbols-outlined text-violet-accent text-body-md" aria-hidden="true">hub</span>
+                  <span class="font-label text-label-sm text-on-surface">Real-Time Socket.IO</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Scroll Indicator -->
+          <div class="mt-12 lg:mt-16 flex justify-center">
+            <a href="#about" aria-label="Scroll to About section" class="inline-flex flex-col items-center gap-2 text-on-surface-variant hover:text-cyan-highlight transition-colors duration-micro">
+              <span class="font-label text-label-sm">Scroll to explore</span>
+              <span class="material-symbols-outlined text-title-lg animate-bounce" aria-hidden="true">keyboard_arrow_down</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT ME SECTION -->
+      <section id="about" class="py-16 sm:py-24 lg:py-28 bg-surface-container-low border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
+            <!-- Left Visual Panel -->
+            <div class="lg:col-span-5 reveal-on-scroll">
+              <div class="rounded-xl bg-surface-container border border-outline-variant p-3">
+                <div class="overflow-hidden rounded-lg aspect-[4/3] bg-surface">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDop6mxx4QX7tpiEtlMF6bYfV-4nx1HKNKOoktWvjikpeV3qfeIM7w14meqZ0UoDQiBFz63I-scxYpZCFlitRAwLbsk5agiEvOfEneOQjZswqxWdgiAMCLjBdu5siuHFPHHVhscj2rKeivtvxRLE6DRG9DE4hYcux9BsvU7ZgjtjwvGN16jvVEPLFqiq21wYEb47s6ujDpXVHSsDYKLCg14BPSoO1RUjWo77CV_c7cC4tFCWvCJcam7gRrBvzA" alt="Minimalist futuristic dark-mode architectural layers representing scalable UI engineering" class="w-full h-full object-cover" data-stitch-original-src="4ff13746a2ae763e===../../images/about_visual_panel.jpg">
+                </div>
+                <div class="p-4 flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-md text-cyan-highlight">Kagitha Dumani Venkatesh</span>
+                    <span class="font-label text-label-sm text-on-surface-variant">Hyderabad, India</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant">
+                    Senior React.js Developer focused on clean component architecture, state predictability, and smooth user experiences.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Content & Bento Highlights -->
+            <div class="lg:col-span-7 flex flex-col gap-8 reveal-on-scroll">
+              <div class="flex flex-col gap-4">
+                <span class="font-label text-label-md text-electric-blue">About Me</span>
+                <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-surface text-balance">
+                  More Than Just Writing Code.
+                </h2>
+                <p class="font-body text-body-md sm:text-body-lg text-on-surface-variant text-pretty">
+                  Senior React.js Developer with 6+ years of experience building web applications using React.js, JavaScript, TypeScript, and Redux Toolkit. Experienced in leading frontend development, organizing reusable components, and integrating RESTful APIs. Skilled in improving performance through lazy loading, reducing redundant API calls, and preventing unnecessary re-renders, while collaborating closely with design and backend teams.
+                </p>
+              </div>
+
+              <!-- Animated Bento Information Cards -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-2 transition-colors duration-showcase hover:border-electric-blue">
+                  <div class="flex items-center gap-2.5 text-electric-blue">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">layers</span>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Reusable Architecture</h3>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                    6+ years structuring scalable React.js applications with modular, maintainable component systems.
+                  </p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-2 transition-colors duration-showcase hover:border-violet-accent">
+                  <div class="flex items-center gap-2.5 text-violet-accent">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_tree</span>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Predictable State &amp; APIs</h3>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                    Managing complex flows with Redux Toolkit and Context API alongside clean REST API integrations.
+                  </p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-2 transition-colors duration-showcase hover:border-cyan-highlight">
+                  <div class="flex items-center gap-2.5 text-cyan-highlight">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Performance &amp; Real-Time</h3>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                    Lazy loading, preventing unnecessary re-renders, reducing redundant calls, and building live Socket.IO experiences.
+                  </p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-2 transition-colors duration-showcase hover:border-electric-blue">
+                  <div class="flex items-center gap-2.5 text-electric-blue">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">devices</span>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cross-Browser Craft</h3>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                    Responsive mobile-to-desktop interfaces built in close collaboration with design and backend engineering teams.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. TECHNICAL SKILLS SECTION -->
+      <section id="skills" class="py-16 sm:py-24 lg:py-28 bg-surface border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal-on-scroll">
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-md text-electric-blue">Core Capabilities</span>
+              <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-surface">
+                My Technical Arsenal
+              </h2>
+            </div>
+
+            <!-- Interactive Category Filter Pills -->
+            <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter technical skills by category">
+              <button type="button" data-skill-filter="all" class="skill-filter-btn rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md transition-colors duration-micro">All</button>
+              <button type="button" data-skill-filter="frontend" class="skill-filter-btn rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-electric-blue px-4 py-2 font-label text-label-md transition-colors duration-micro">Frontend</button>
+              <button type="button" data-skill-filter="styling" class="skill-filter-btn rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-electric-blue px-4 py-2 font-label text-label-md transition-colors duration-micro">Styling &amp; UI</button>
+              <button type="button" data-skill-filter="state" class="skill-filter-btn rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-electric-blue px-4 py-2 font-label text-label-md transition-colors duration-micro">State &amp; Real-Time</button>
+              <button type="button" data-skill-filter="backend" class="skill-filter-btn rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-electric-blue px-4 py-2 font-label text-label-md transition-colors duration-micro">Backend &amp; Tools</button>
+            </div>
+          </div>
+
+          <!-- Category Bento Grid -->
+          <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal-on-scroll">
+
+            <!-- Frontend -->
+            <article data-skill-category="frontend" class="skill-card rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-5 transition-colors duration-showcase hover:border-electric-blue">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-on-primary-container">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">code</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface">Frontend</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">React.js</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">JavaScript ES6+</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">TypeScript</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">HTML5</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">CSS3</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">jQuery</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">React Hooks</span>
+              </div>
+            </article>
+
+            <!-- Frameworks & Libraries -->
+            <article data-skill-category="frontend styling" class="skill-card rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-5 transition-colors duration-showcase hover:border-violet-accent">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-secondary-container flex items-center justify-center text-on-secondary-container">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">widgets</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface">Frameworks &amp; Libraries</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-violet-accent transition-colors">Next.js</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-violet-accent transition-colors">Vue.js</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-violet-accent transition-colors">Bootstrap</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-violet-accent transition-colors">Material UI</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-cyan-highlight hover:border-cyan-highlight transition-colors">Konva.js</span>
+              </div>
+            </article>
+
+            <!-- Styling -->
+            <article data-skill-category="styling" class="skill-card rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-5 transition-colors duration-showcase hover:border-cyan-highlight">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">palette</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface">Styling</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-cyan-highlight transition-colors">Sass</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-cyan-highlight transition-colors">Styled Components</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-cyan-highlight transition-colors">CSS Modules</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-cyan-highlight transition-colors">Tailwind CSS</span>
+              </div>
+            </article>
+
+            <!-- State Management & Real-Time -->
+            <article data-skill-category="state" class="skill-card rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-5 transition-colors duration-showcase hover:border-electric-blue">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-on-primary-container">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">sync_alt</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface">State &amp; Real-Time</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">Redux</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">Redux Toolkit</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-electric-blue transition-colors">Context API</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-cyan-highlight hover:border-cyan-highlight transition-colors">Socket.IO</span>
+              </div>
+            </article>
+
+            <!-- Backend & Database -->
+            <article data-skill-category="backend" class="skill-card rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-5 transition-colors duration-showcase hover:border-violet-accent">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-secondary-container flex items-center justify-center text-on-secondary-container">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dns</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface">Backend &amp; Database</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-violet-accent transition-colors">Node.js</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-violet-accent transition-colors">Express.js</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-violet-accent transition-colors">MySQL</span>
+              </div>
+            </article>
+
+            <!-- Tools -->
+            <article data-skill-category="backend" class="skill-card rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-5 transition-colors duration-showcase hover:border-cyan-highlight">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">build</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface">Developer Tools</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-cyan-highlight transition-colors">Git</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-cyan-highlight transition-colors">VS Code</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-cyan-highlight transition-colors">Postman</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-cyan-highlight transition-colors">npm</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3.5 py-1.5 font-label text-label-md text-on-surface hover:border-cyan-highlight transition-colors">Yarn</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PROFESSIONAL EXPERIENCE TIMELINE -->
+      <section id="experience" class="py-16 sm:py-24 lg:py-28 bg-surface-container-low border-b border-outline-variant/40">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-12">
+          <div class="flex flex-col gap-3 reveal-on-scroll">
+            <span class="font-label text-label-md text-electric-blue">Career Timeline</span>
+            <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-surface">
+              My Professional Journey
+            </h2>
+          </div>
+
+          <!-- Vertical Timeline -->
+          <div class="relative pl-6 sm:pl-10 flex flex-col gap-8">
+            <!-- Vertical Connector Line -->
+            <div class="absolute left-2 sm:left-3.5 top-2 bottom-2 w-0.5 bg-outline-variant" aria-hidden="true"></div>
+
+            <!-- Experience 1 -->
+            <article class="relative reveal-on-scroll">
+              <div class="absolute -left-6 sm:-left-9 top-6 w-4 h-4 rounded-full bg-electric-blue border-4 border-surface-container-low" aria-hidden="true"></div>
+              <div class="rounded-lg bg-surface-container border border-outline-variant p-6 sm:p-8 flex flex-col gap-4 transition-colors duration-showcase hover:border-electric-blue">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <h3 class="font-headline text-headline-md text-on-surface">Senior React.js Developer</h3>
+                    <p class="font-title text-title-md text-cyan-highlight">JTEK Software</p>
+                  </div>
+                  <span class="self-start sm:self-center rounded-full bg-primary-container text-on-primary-container px-3.5 py-1 font-label text-label-sm tabular-nums">
+                    December 2023 – Present
+                  </span>
+                </div>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-body-sm sm:text-body-md text-on-surface-variant">
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-electric-blue text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Led frontend development of a real-time event platform using React.js and Socket.IO.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-electric-blue text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Optimized frontend performance using lazy loading.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-electric-blue text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Reduced redundant API calls.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-electric-blue text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Prevented unnecessary component re-renders.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-electric-blue text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Collaborated with backend engineers on API integration.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-electric-blue text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Resolved cross-browser UI issues.</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Experience 2 -->
+            <article class="relative reveal-on-scroll">
+              <div class="absolute -left-6 sm:-left-9 top-6 w-4 h-4 rounded-full bg-violet-accent border-4 border-surface-container-low" aria-hidden="true"></div>
+              <div class="rounded-lg bg-surface-container border border-outline-variant p-6 sm:p-8 flex flex-col gap-4 transition-colors duration-showcase hover:border-violet-accent">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <h3 class="font-headline text-headline-md text-on-surface">Senior React.js Developer</h3>
+                    <p class="font-title text-title-md text-violet-accent">Ascend International</p>
+                  </div>
+                  <span class="self-start sm:self-center rounded-full bg-surface-container-high border border-outline-variant text-on-surface-variant px-3.5 py-1 font-label text-label-sm tabular-nums">
+                    April 2023 – December 2023
+                  </span>
+                </div>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-body-sm sm:text-body-md text-on-surface-variant">
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-violet-accent text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Developed responsive admin dashboards from client-provided designs.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-violet-accent text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Defined component structures and Redux state-management approaches.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-violet-accent text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Integrated RESTful APIs.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-violet-accent text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Optimized Redux state management.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-violet-accent text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Delivered an in-browser design studio using Konva.js.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-violet-accent text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Developed production application features.</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Experience 3 -->
+            <article class="relative reveal-on-scroll">
+              <div class="absolute -left-6 sm:-left-9 top-6 w-4 h-4 rounded-full bg-cyan-highlight border-4 border-surface-container-low" aria-hidden="true"></div>
+              <div class="rounded-lg bg-surface-container border border-outline-variant p-6 sm:p-8 flex flex-col gap-4 transition-colors duration-showcase hover:border-cyan-highlight">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <h3 class="font-headline text-headline-md text-on-surface">React.js Developer</h3>
+                    <p class="font-title text-title-md text-cyan-highlight">Grepthor Software Solutions</p>
+                  </div>
+                  <span class="self-start sm:self-center rounded-full bg-surface-container-high border border-outline-variant text-on-surface-variant px-3.5 py-1 font-label text-label-sm tabular-nums">
+                    February 2020 – March 2023
+                  </span>
+                </div>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-body-sm sm:text-body-md text-on-surface-variant">
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-cyan-highlight text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Developed and maintained single-page applications.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-cyan-highlight text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Worked on GoWash and Poligrow applications.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-cyan-highlight text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Implemented responsive mobile, tablet, and desktop interfaces.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-cyan-highlight text-body-lg shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Integrated RESTful APIs.</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FEATURED PROJECTS SECTION -->
+      <section id="projects" class="py-16 sm:py-24 lg:py-28 bg-surface border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-12">
+          <div class="flex flex-col gap-3 reveal-on-scroll">
+            <span class="font-label text-label-md text-electric-blue">Production Work</span>
+            <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-surface">
+              Selected Projects
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+              Real-world web applications architected for real-time collaboration, interactive canvas editing, document verification, and multi-location operations.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+            <!-- Project 1: Primary Featured (Spans 2 columns on desktop) -->
+            <article data-component-id="card-featured" data-component-type="card" data-component-variant="action" class="lg:col-span-2 group rounded-xl bg-surface-container border border-outline-variant overflow-hidden grid grid-cols-1 lg:grid-cols-12 transition-colors duration-showcase hover:border-electric-blue reveal-on-scroll">
+              <!-- Custom Browser Preview Mockup -->
+              <div class="lg:col-span-7 bg-surface-container-low p-4 sm:p-6 flex items-center justify-center border-b lg:border-b-0 lg:border-r border-outline-variant overflow-hidden">
+                <div class="w-full rounded-lg bg-surface border border-outline-variant overflow-hidden transition-transform duration-showcase ease-showcase group-hover:scale-[1.02]">
+                  <!-- Browser Chrome -->
+                  <div class="px-4 py-2.5 bg-surface-container-high border-b border-outline-variant flex items-center justify-between">
+                    <div class="flex items-center gap-1.5">
+                      <span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-warning"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-success"></span>
+                    </div>
+                    <span class="font-label text-label-sm text-on-surface-variant">MySikhCommunity · Real-Time Marketplace</span>
+                    <span class="rounded-full bg-tertiary-container text-on-tertiary-container px-2 py-0.5 font-label text-label-sm">Live Socket.IO</span>
+                  </div>
+                  <!-- Mockup Content -->
+                  <div class="p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-12 gap-4">
+                    <div class="sm:col-span-7 flex flex-col gap-3">
+                      <div class="flex items-center justify-between">
+                        <span class="font-title text-title-md text-on-surface">Event &amp; Vendor Discovery</span>
+                        <span class="font-label text-label-sm text-cyan-highlight">Filters Active</span>
+                      </div>
+                      <div class="grid grid-cols-2 gap-2.5">
+                        <div class="rounded bg-surface-container p-3 border border-outline-variant flex flex-col gap-1">
+                          <span class="font-label text-label-sm text-electric-blue">Catering</span>
+                          <span class="font-body text-body-sm text-on-surface">Booking Calendar</span>
+                        </div>
+                        <div class="rounded bg-surface-container p-3 border border-outline-variant flex flex-col gap-1">
+                          <span class="font-label text-label-sm text-violet-accent">Venues</span>
+                          <span class="font-body text-body-sm text-on-surface">Payment Checkout</span>
+                        </div>
+                      </div>
+                      <div class="rounded bg-surface-container p-3 border border-outline-variant flex items-center justify-between">
+                        <span class="font-body text-body-sm text-on-surface-variant">Vendor Dashboard &amp; Live UI Updates</span>
+                        <span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">sync</span>
+                      </div>
+                    </div>
+                    <div class="sm:col-span-5 rounded bg-surface-container p-3 border border-outline-variant flex flex-col justify-between gap-3">
+                      <div class="flex items-center justify-between border-b border-outline-variant pb-2">
+                        <span class="font-label text-label-sm text-on-surface">Real-Time Chat</span>
+                        <span class="w-2 h-2 rounded-full bg-success"></span>
+                      </div>
+                      <div class="flex flex-col gap-2">
+                        <div class="rounded bg-surface-container-high px-3 py-1.5 text-label-sm text-on-surface-variant self-start">Vendor availability confirmed</div>
+                        <div class="rounded bg-primary-container px-3 py-1.5 text-label-sm text-on-primary-container self-end">Booking slot locked</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project Details -->
+              <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between gap-6">
+                <div class="flex flex-col gap-4">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="rounded-full bg-primary-container text-on-primary-container px-3 py-1 font-label text-label-sm">Primary Featured</span>
+                    <span class="font-label text-label-sm text-on-surface-variant">JTEK Software</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md sm:text-headline-lg-mobile text-on-surface">
+                    MySikhCommunity
+                  </h3>
+                  <p class="font-body text-body-md text-on-surface-variant">
+                    Online Marketplace for Events &amp; Local Services. Built a real-time event and local services marketplace with live messaging, vendor listings, search filters, booking calendars, payment integration, dashboards, and live UI updates.
+                  </p>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">React.js</span>
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">Redux Toolkit</span>
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-cyan-highlight">Socket.IO</span>
+                  </div>
+                </div>
+                <div>
+                  <button type="button" data-project-modal="mysikh" class="inline-flex items-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-body text-label-lg transition-transform duration-micro hover:-translate-y-0.5 hover:bg-cyan-highlight hover:text-on-tertiary">
+                    <span>View Details</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Chill Baby Technologies (Konva.js Highlight) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col justify-between transition-colors duration-showcase hover:border-violet-accent reveal-on-scroll">
+              <div class="bg-surface-container-low p-4 sm:p-6 border-b border-outline-variant overflow-hidden">
+                <div class="w-full rounded-lg bg-surface border border-outline-variant overflow-hidden transition-transform duration-showcase ease-showcase group-hover:scale-[1.02]">
+                  <div class="px-4 py-2 bg-surface-container-high border-b border-outline-variant flex items-center justify-between">
+                    <span class="font-label text-label-sm text-on-surface-variant">Konva.js Design Studio</span>
+                    <span class="rounded-full bg-secondary-container text-on-secondary-container px-2.5 py-0.5 font-label text-label-sm">Canvas Editor</span>
+                  </div>
+                  <div class="p-4 grid grid-cols-12 gap-3 items-center">
+                    <div class="col-span-3 flex flex-col gap-2">
+                      <div class="rounded bg-surface-container p-2 border border-outline-variant text-center font-label text-label-sm text-on-surface-variant">Text</div>
+                      <div class="rounded bg-surface-container p-2 border border-outline-variant text-center font-label text-label-sm text-on-surface-variant">Image</div>
+                      <div class="rounded bg-surface-container p-2 border border-outline-variant flex justify-center gap-1">
+                        <span class="w-3 h-3 rounded-full bg-electric-blue"></span>
+                        <span class="w-3 h-3 rounded-full bg-violet-accent"></span>
+                        <span class="w-3 h-3 rounded-full bg-cyan-highlight"></span>
+                      </div>
+                    </div>
+                    <div class="col-span-9 rounded bg-surface-container-low border border-dashed border-violet-accent p-5 flex flex-col items-center justify-center gap-2">
+                      <div class="rounded border border-cyan-highlight px-4 py-2 bg-surface-container text-label-md text-on-surface">
+                        Drag, Resize &amp; Customize
+                      </div>
+                      <span class="font-label text-label-sm text-on-surface-variant">Interactive Canvas Layer</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-6 sm:p-8 flex flex-col justify-between gap-6 flex-1">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-violet-accent">Ascend International</span>
+                    <span class="rounded-full bg-secondary-container text-on-secondary-container px-2.5 py-0.5 font-label text-label-sm">Konva.js Highlight</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-surface">Chill Baby Technologies</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">
+                    Responsive admin dashboard and in-browser interactive design studio enabling text and image manipulation, drag-and-drop, resizing, color customization, and design downloads.
+                  </p>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">React.js</span>
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">Redux</span>
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-violet-accent">Konva.js</span>
+                  </div>
+                </div>
+                <div>
+                  <button type="button" data-project-modal="chillbaby" class="inline-flex items-center gap-2 text-electric-blue font-body text-label-lg hover:text-cyan-highlight transition-colors">
+                    <span>View Details</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Royal Stamp -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col justify-between transition-colors duration-showcase hover:border-cyan-highlight reveal-on-scroll">
+              <div class="bg-surface-container-low p-4 sm:p-6 border-b border-outline-variant overflow-hidden">
+                <div class="w-full rounded-lg bg-surface border border-outline-variant overflow-hidden transition-transform duration-showcase ease-showcase group-hover:scale-[1.02]">
+                  <div class="px-4 py-2 bg-surface-container-high border-b border-outline-variant flex items-center justify-between">
+                    <span class="font-label text-label-sm text-on-surface-variant">Royal Stamp · Verification</span>
+                    <span class="rounded-full bg-tertiary-container text-on-tertiary-container px-2.5 py-0.5 font-label text-label-sm">TypeScript</span>
+                  </div>
+                  <div class="p-4 grid grid-cols-12 gap-3">
+                    <div class="col-span-5 rounded bg-surface-container p-3 border border-outline-variant flex flex-col gap-2">
+                      <div class="flex items-center gap-1.5 text-cyan-highlight font-label text-label-sm">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">folder</span>
+                        <span>Verified Docs</span>
+                      </div>
+                      <div class="flex items-center gap-1.5 text-on-surface-variant font-label text-label-sm">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">folder_open</span>
+                        <span>Pending Review</span>
+                      </div>
+                    </div>
+                    <div class="col-span-7 rounded bg-surface-container p-3 border border-outline-variant flex flex-col items-center justify-center gap-1.5 text-center">
+                      <span class="material-symbols-outlined text-electric-blue text-headline-md" aria-hidden="true">upload_file</span>
+                      <span class="font-label text-label-sm text-on-surface">Upload &amp; Preview</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-6 sm:p-8 flex flex-col justify-between gap-6 flex-1">
+                <div class="flex flex-col gap-3">
+                  <span class="font-label text-label-sm text-cyan-highlight">Ascend International</span>
+                  <h3 class="font-headline text-headline-md text-on-surface">Royal Stamp Document Verification</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">
+                    Document verification platform featuring structured document upload, high-clarity document preview, and folder-based document organization.
+                  </p>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">React.js</span>
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-cyan-highlight">TypeScript</span>
+                  </div>
+                </div>
+                <div>
+                  <button type="button" data-project-modal="royalstamp" class="inline-flex items-center gap-2 text-electric-blue font-body text-label-lg hover:text-cyan-highlight transition-colors">
+                    <span>View Details</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: GoWash & Poligrow Foods -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-2 group rounded-xl bg-surface-container border border-outline-variant overflow-hidden grid grid-cols-1 lg:grid-cols-12 transition-colors duration-showcase hover:border-electric-blue reveal-on-scroll">
+              <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between gap-6 order-2 lg:order-1">
+                <div class="flex flex-col gap-3">
+                  <span class="font-label text-label-sm text-electric-blue">Grepthor Software Solutions</span>
+                  <h3 class="font-headline text-headline-md text-on-surface">GoWash &amp; Poligrow Foods SPAs</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">
+                    Car wash administration dashboard for multiple UK locations alongside product and order management single-page applications built for responsive mobile, tablet, and desktop workflows.
+                  </p>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">React.js</span>
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">JavaScript</span>
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">jQuery</span>
+                    <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">Bootstrap</span>
+                  </div>
+                </div>
+                <div>
+                  <button type="button" data-project-modal="gowash" class="inline-flex items-center gap-2 text-electric-blue font-body text-label-lg hover:text-cyan-highlight transition-colors">
+                    <span>View Details</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="lg:col-span-7 bg-surface-container-low p-4 sm:p-6 flex items-center justify-center border-b lg:border-b-0 lg:border-l border-outline-variant order-1 lg:order-2 overflow-hidden">
+                <div class="w-full rounded-lg bg-surface border border-outline-variant overflow-hidden transition-transform duration-showcase ease-showcase group-hover:scale-[1.02]">
+                  <div class="px-4 py-2 bg-surface-container-high border-b border-outline-variant flex items-center justify-between">
+                    <span class="font-label text-label-sm text-on-surface-variant">Multi-Location UK Admin &amp; Order SPA</span>
+                    <span class="font-label text-label-sm text-electric-blue">Responsive SPA</span>
+                  </div>
+                  <div class="p-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div class="rounded bg-surface-container p-3 border border-outline-variant flex flex-col gap-1">
+                      <span class="font-label text-label-sm text-electric-blue">GoWash UK</span>
+                      <span class="font-body text-body-sm text-on-surface">Location Ops</span>
+                    </div>
+                    <div class="rounded bg-surface-container p-3 border border-outline-variant flex flex-col gap-1">
+                      <span class="font-label text-label-sm text-cyan-highlight">Poligrow Foods</span>
+                      <span class="font-body text-body-sm text-on-surface">Product Catalog</span>
+                    </div>
+                    <div class="rounded bg-surface-container p-3 border border-outline-variant flex flex-col gap-1">
+                      <span class="font-label text-label-sm text-violet-accent">Orders</span>
+                      <span class="font-body text-body-sm text-on-surface">Order Management</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. WHAT I DO SECTION -->
+      <section id="services" class="py-16 sm:py-24 lg:py-28 bg-surface-container-low border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-12">
+          <div class="flex flex-col gap-3 reveal-on-scroll">
+            <span class="font-label text-label-md text-electric-blue">Engineering Focus</span>
+            <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-surface">
+              What I Bring to the Table
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal-on-scroll">
+            <article class="rounded-md bg-surface-container border border-outline-variant p-6 flex flex-col gap-3 transition-transform duration-micro hover:-translate-y-1 hover:border-electric-blue">
+              <span class="material-symbols-outlined text-electric-blue text-headline-md" aria-hidden="true">web</span>
+              <h3 class="font-title text-title-lg text-on-surface">Frontend Development</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Building responsive, maintainable interfaces using React.js and modern JavaScript.</p>
+            </article>
+
+            <article class="rounded-md bg-surface-container border border-outline-variant p-6 flex flex-col gap-3 transition-transform duration-micro hover:-translate-y-1 hover:border-violet-accent">
+              <span class="material-symbols-outlined text-violet-accent text-headline-md" aria-hidden="true">domain</span>
+              <h3 class="font-title text-title-lg text-on-surface">Frontend Architecture</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Structuring scalable applications with reusable components and clean architecture.</p>
+            </article>
+
+            <article class="rounded-md bg-surface-container border border-outline-variant p-6 flex flex-col gap-3 transition-transform duration-micro hover:-translate-y-1 hover:border-cyan-highlight">
+              <span class="material-symbols-outlined text-cyan-highlight text-headline-md" aria-hidden="true">speed</span>
+              <h3 class="font-title text-title-lg text-on-surface">Performance Optimization</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Lazy loading, reducing unnecessary renders, and efficient API handling.</p>
+            </article>
+
+            <article class="rounded-md bg-surface-container border border-outline-variant p-6 flex flex-col gap-3 transition-transform duration-micro hover:-translate-y-1 hover:border-electric-blue">
+              <span class="material-symbols-outlined text-electric-blue text-headline-md" aria-hidden="true">schema</span>
+              <h3 class="font-title text-title-lg text-on-surface">State Management</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Managing complex application state using Redux Toolkit and Context API.</p>
+            </article>
+
+            <article class="rounded-md bg-surface-container border border-outline-variant p-6 flex flex-col gap-3 transition-transform duration-micro hover:-translate-y-1 hover:border-violet-accent">
+              <span class="material-symbols-outlined text-violet-accent text-headline-md" aria-hidden="true">cell_tower</span>
+              <h3 class="font-title text-title-lg text-on-surface">Real-Time Applications</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Implementing real-time user experiences using Socket.IO.</p>
+            </article>
+
+            <article class="rounded-md bg-surface-container border border-outline-variant p-6 flex flex-col gap-3 transition-transform duration-micro hover:-translate-y-1 hover:border-cyan-highlight">
+              <span class="material-symbols-outlined text-cyan-highlight text-headline-md" aria-hidden="true">draw</span>
+              <h3 class="font-title text-title-lg text-on-surface">Interactive UI Development</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Building interactive visual experiences using Konva.js.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. EDUCATION SECTION -->
+      <section id="education" class="py-16 sm:py-20 bg-surface border-b border-outline-variant/40">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-10">
+          <div class="flex flex-col gap-3 reveal-on-scroll">
+            <span class="font-label text-label-md text-electric-blue">Academic Background</span>
+            <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-surface">
+              Education
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal-on-scroll">
+            <article class="rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="material-symbols-outlined text-electric-blue text-headline-md" aria-hidden="true">school</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-cyan-highlight tabular-nums">2019</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface">B.Tech – Electronics &amp; Communication Engineering (ECE)</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Usha Rama College of Engineering &amp; Technology</p>
+              <span class="font-label text-label-sm text-on-surface-variant">JNTUK Affiliated</span>
+            </article>
+
+            <article class="rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="material-symbols-outlined text-violet-accent text-headline-md" aria-hidden="true">workspace_premium</span>
+                <span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface-variant tabular-nums">2016</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface">Diploma – Electronics &amp; Communication Engineering</h3>
+              <p class="font-body text-body-md text-on-surface-variant">A.A.N.M &amp; V.V.R.S.R Polytechnic</p>
+              <span class="font-label text-label-sm text-on-surface-variant">SBTET</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. CONTACT SECTION -->
+      <section id="contact" class="py-16 sm:py-24 lg:py-28 bg-surface-container-low contact-glow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
+            <!-- Left: Contact Details -->
+            <div class="lg:col-span-5 flex flex-col gap-8 reveal-on-scroll">
+              <div class="flex flex-col gap-3">
+                <span class="font-label text-label-md text-cyan-highlight">Get in Touch</span>
+                <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-surface text-balance">
+                  Have an Interesting Project in Mind?
+                </h2>
+                <p class="font-body text-body-md sm:text-body-lg text-on-surface-variant">
+                  Let&#39;s connect and build something meaningful together.
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-4">
+                <a href="mailto:venkatdev0807@gmail.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface-container border border-outline-variant p-4 flex items-center gap-4 transition-colors duration-micro hover:border-electric-blue">
+                  <div class="w-11 h-11 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="font-label text-label-sm text-on-surface-variant">Email</p>
+                    <p class="font-title text-title-md text-on-surface break-all">venkatdev0807@gmail.com</p>
+                  </div>
+                </a>
+
+                <a href="tel:+917842201307" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface-container border border-outline-variant p-4 flex items-center gap-4 transition-colors duration-micro hover:border-cyan-highlight">
+                  <div class="w-11 h-11 rounded bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                  </div>
+                  <div>
+                    <p class="font-label text-label-sm text-on-surface-variant">Phone</p>
+                    <p class="font-title text-title-md text-on-surface tabular-nums">+91 78422 01307</p>
+                  </div>
+                </a>
+
+                <div class="rounded-md bg-surface-container border border-outline-variant p-4 flex items-center gap-4">
+                  <div class="w-11 h-11 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+                  </div>
+                  <div>
+                    <p class="font-label text-label-sm text-on-surface-variant">Location</p>
+                    <p class="font-title text-title-md text-on-surface">Hyderabad, India</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Contact Form -->
+            <div class="lg:col-span-7 reveal-on-scroll">
+              <form id="contact-form" class="rounded-xl bg-surface-container border border-outline-variant p-6 sm:p-8 flex flex-col gap-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Name</span>
+                    <input id="contact-name" type="text" required placeholder="Your full name" class="w-full rounded bg-surface-container-low border border-outline-variant px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none">
+                  </label>
+
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</span>
+                    <input id="contact-email" type="email" required placeholder="you@company.com" inputmode="email" class="w-full rounded bg-surface-container-low border border-outline-variant px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none">
+                  </label>
+                </div>
+
+                <label data-component-id="input-field-subject" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Subject</span>
+                  <input id="contact-subject" type="text" required placeholder="Role, project, or collaboration inquiry" class="w-full rounded bg-surface-container-low border border-outline-variant px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none">
+                </label>
+
+                <label data-component-id="input-field-textarea" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Message</span>
+                  <textarea id="contact-message" rows="4" required placeholder="Tell me about your team, timeline, or frontend goals..." class="w-full rounded bg-surface-container-low border border-outline-variant px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none"></textarea>
+                </label>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                  <p class="font-body text-body-sm text-on-surface-variant">
+                    Opens your email client to send directly to venkatdev0807@gmail.com.
+                  </p>
+                  <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-body text-label-lg whitespace-nowrap shrink-0 transition-transform duration-micro hover:-translate-y-0.5 hover:bg-cyan-highlight hover:text-on-tertiary">
+                    <span data-design-text-token="label-lg">Send Message</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-surface border-t border-outline-variant py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="flex flex-col gap-1.5">
+            <p class="font-headline text-headline-md text-on-surface">Kagitha Dumani Venkatesh</p>
+            <p class="font-label text-label-md text-cyan-highlight">Senior React.js Developer</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Crafting modern digital experiences with passion.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-6">
+            <a href="#home" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Home</a>
+            <a href="#about" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">About</a>
+            <a href="#skills" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Skills</a>
+            <a href="#experience" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Experience</a>
+            <a href="#projects" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Projects</a>
+            <a href="#contact" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Contact</a>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-outline-variant/60 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p class="font-label text-label-sm text-on-surface-variant">
+            © 2026 Kagitha Dumani Venkatesh. All rights reserved.
+          </p>
+          <a href="#home" aria-label="Back to top" class="inline-flex items-center gap-2 rounded-full bg-surface-container border border-outline-variant px-4 py-2 font-label text-label-sm text-on-surface hover:border-electric-blue hover:text-cyan-highlight transition-colors duration-micro">
+            <span>Back to top</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_upward</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-surface/80 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="w-full max-w-2xl rounded-xl bg-surface-container border border-outline-variant p-6 sm:p-8 flex flex-col gap-5 shadow-2xl">
+        <div class="flex items-start justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <span id="modal-company" class="font-label text-label-sm text-cyan-highlight"></span>
+            <h3 id="modal-title" class="font-headline text-headline-md text-on-surface"></h3>
+          </div>
+          <button id="modal-close" type="button" aria-label="Close project details" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant text-on-surface hover:border-electric-blue">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <p id="modal-desc" class="font-body text-body-md text-on-surface-variant"></p>
+        <div class="flex flex-col gap-2">
+          <p class="font-label text-label-md text-on-surface">Key Features</p>
+          <ul id="modal-features" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-body-sm text-on-surface-variant"></ul>
+        </div>
+        <div id="modal-tech" class="flex flex-wrap gap-2 pt-2 border-t border-outline-variant"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      // Sticky navbar glass effect on scroll
+      const navbar = document.getElementById('navbar');
+      const handleScroll = () => {
+        if (window.scrollY > 24) {
+          navbar.classList.add('bg-surface/85', 'backdrop-blur-xl', 'border-outline-variant');
+          navbar.classList.remove('border-transparent');
+        } else {
+          navbar.classList.remove('bg-surface/85', 'backdrop-blur-xl', 'border-outline-variant');
+          navbar.classList.add('border-transparent');
+        }
+      };
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      // Mobile menu toggle
+      const menuToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      const closeMenu = () => {
+        mobileMenu.classList.add('hidden');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuIcon.textContent = 'menu';
+      };
+
+      menuToggle.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        if (isOpen) {
+          closeMenu();
+        } else {
+          mobileMenu.classList.remove('hidden');
+          menuToggle.setAttribute('aria-expanded', 'true');
+          menuIcon.textContent = 'close';
+        }
+      });
+
+      mobileLinks.forEach((link) => {
+        link.addEventListener('click', closeMenu);
+      });
+
+      // Scroll reveal with IntersectionObserver using WAAPI (never leaves content hidden)
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const reveals = document.querySelectorAll('.reveal-on-scroll');
+      if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.animate(
+                  [
+                    { opacity: 0.35, transform: 'translateY(18px)' },
+                    { opacity: 1, transform: 'translateY(0)' }
+                  ],
+                  { duration: 480, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'both' }
+                );
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08 }
+        );
+        reveals.forEach((el) => observer.observe(el));
+      }
+
+      // Active navigation indicator on scroll
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-link');
+      if ('IntersectionObserver' in window) {
+        const navObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const id = entry.target.getAttribute('id');
+                navLinks.forEach((link) => {
+                  link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+                });
+              }
+            });
+          },
+          { rootMargin: '-40% 0px -50% 0px' }
+        );
+        sections.forEach((sec) => navObserver.observe(sec));
+      }
+
+      // Skill category filter
+      const filterBtns = document.querySelectorAll('.skill-filter-btn');
+      const skillCards = document.querySelectorAll('.skill-card');
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-skill-filter');
+          filterBtns.forEach((b) => {
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('bg-surface-container', 'border', 'border-outline-variant', 'text-on-surface-variant');
+          });
+          btn.classList.add('bg-primary', 'text-on-primary');
+          btn.classList.remove('bg-surface-container', 'border', 'border-outline-variant', 'text-on-surface-variant');
+
+          skillCards.forEach((card) => {
+            const cats = (card.getAttribute('data-skill-category') || '').split(' ');
+            if (filter === 'all' || cats.includes(filter)) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Project Details Modal
+      const projectData = {
+        mysikh: {
+          company: 'JTEK Software',
+          title: 'MySikhCommunity — Online Marketplace for Events & Local Services',
+          desc: 'A real-time event and local services marketplace engineered for live collaboration, vendor discovery, and seamless event booking.',
+          features: ['Real-time messaging (Socket.IO)', 'Vendor listings', 'Search filters', 'Booking calendars', 'Payment integration', 'Dashboards & live UI updates'],
+          tech: ['React.js', 'Redux Toolkit', 'Socket.IO']
+        },
+        chillbaby: {
+          company: 'Ascend International',
+          title: 'Chill Baby Technologies — Admin Dashboard & Interactive Design Studio',
+          desc: 'A responsive administration dashboard paired with an in-browser interactive design studio powered by Konva.js.',
+          features: ['Responsive admin dashboard', 'REST API integration', 'State management', 'Interactive design studio (Konva.js)', 'Text & image manipulation', 'Drag and drop, resizing, color customization & design downloads'],
+          tech: ['React.js', 'Redux', 'Konva.js']
+        },
+        royalstamp: {
+          company: 'Ascend International',
+          title: 'Royal Stamp — Document Verification Platform',
+          desc: 'A TypeScript-driven React application for uploading, previewing, and organizing verified documents.',
+          features: ['Document upload', 'Document preview', 'Folder-based document organization'],
+          tech: ['React.js', 'TypeScript']
+        },
+        gowash: {
+          company: 'Grepthor Software Solutions',
+          title: 'GoWash & Poligrow Foods — SPA Web Applications',
+          desc: 'Single-page web applications including a multi-location UK car wash administration dashboard and product/order management interfaces.',
+          features: ['Car wash administration dashboard for multiple UK locations', 'Product management interfaces', 'Order management interfaces', 'Responsive single-page applications'],
+          tech: ['React.js', 'JavaScript', 'jQuery', 'Bootstrap']
+        }
+      };
+
+      const modal = document.getElementById('project-modal');
+      const modalClose = document.getElementById('modal-close');
+      const modalCompany = document.getElementById('modal-company');
+      const modalTitle = document.getElementById('modal-title');
+      const modalDesc = document.getElementById('modal-desc');
+      const modalFeatures = document.getElementById('modal-features');
+      const modalTech = document.getElementById('modal-tech');
+
+      document.querySelectorAll('[data-project-modal]').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const key = trigger.getAttribute('data-project-modal');
+          const item = projectData[key];
+          if (!item) return;
+
+          modalCompany.textContent = item.company;
+          modalTitle.textContent = item.title;
+          modalDesc.textContent = item.desc;
+          modalFeatures.innerHTML = item.features
+            .map((f) => '<li class="flex items-start gap-2"><span class="material-symbols-outlined text-cyan-highlight text-body-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span>' + f + '</span></li>')
+            .join('');
+          modalTech.innerHTML = item.tech
+            .map((t) => '<span class="rounded-full bg-surface-container-high border border-outline-variant px-3 py-1 font-label text-label-sm text-on-surface">' + t + '</span>')
+            .join('');
+
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+        });
+      });
+
+      const closeModal = () => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      };
+      modalClose.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      // Contact form -> opens user's email client with pre-filled details (no fake submission)
+      const contactForm = document.getElementById('contact-form');
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const subject = document.getElementById('contact-subject').value.trim();
+        const message = document.getElementById('contact-message').value.trim();
+        const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+        window.location.href = 'mailto:venkatdev0807@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + body;
+      });
+
+      // Subtle desktop mouse-follow spotlight & hero card tilt (respects reduced motion & pointer fine)
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const finePointer = window.matchMedia('(pointer: fine)').matches;
+      const cursorGlow = document.getElementById('cursor-glow');
+      const heroTilt = document.getElementById('hero-tilt-card');
+
+      if (!prefersReduced && finePointer && cursorGlow) {
+        document.addEventListener('mousemove', (e) => {
+          cursorGlow.style.opacity = '1';
+          cursorGlow.style.background =
+            'radial-gradient(420px circle at ' + e.clientX + 'px ' + e.clientY + 'px, rgba(79, 140, 255, 0.08), transparent 65%)';
+        });
+      }
+
+      if (!prefersReduced && finePointer && heroTilt) {
+        heroTilt.addEventListener('mousemove', (e) => {
+          const rect = heroTilt.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          heroTilt.style.transform = 'perspective(900px) rotateX(' + (-y * 5).toFixed(2) + 'deg) rotateY(' + (x * 5).toFixed(2) + 'deg)';
+        });
+        heroTilt.addEventListener('mouseleave', () => {
+          heroTilt.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
