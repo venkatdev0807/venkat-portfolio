@@ -845,7 +845,14 @@ export function createApiRouter(): Router {
 
 export function createApiApp(options?: { mountAtRootAlso?: boolean }) {
   const app = express();
-  app.use(express.json({ limit: '1mb' }));
+  const jsonParser = express.json({ limit: '1mb' });
+  app.use((req, res, next) => {
+    if (req.body !== undefined && typeof req.body === 'object') {
+      next();
+      return;
+    }
+    jsonParser(req, res, next);
+  });
   const apiRouter = createApiRouter();
   app.use('/api', apiRouter);
   if (options?.mountAtRootAlso) {
