@@ -101,6 +101,11 @@ export default function OwnerManagerModal({
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
+        if (res.status === 404) {
+          throw new Error(
+            'Backend API (/api/owner/dashboard) returned 404. Redeploy with /api enabled or run via npm run dev.'
+          );
+        }
         throw new Error(data.error || 'Unable to load owner dashboard.');
       }
       setFormConfig(data.formConfig || null);
@@ -225,12 +230,21 @@ export default function OwnerManagerModal({
         body: JSON.stringify({ sheetUrl: sheetInput.trim() }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || 'Failed to save Google Sheet link.');
+      if (!res.ok) {
+        if (res.status === 404) {
+          throw new Error(
+            'Backend API (/api/owner/reviews/sheet) returned 404. Redeploy with /api enabled or set GOOGLE_SHEET_URL in Vercel Environment Variables.'
+          );
+        }
+        throw new Error(data.error || 'Failed to save Google Sheet link.');
+      }
       setSheetUrl(data.sheetUrl || '');
       onReviewsUpdated();
       setStatusNotice(
         data.sheetUrl
-          ? `Connected Google Sheet! Found ${data.approvedCount} row(s) marked "Yes" in the Approved column.`
+          ? data.persistent === false
+            ? `Connected Google Sheet! Found ${data.approvedCount} approved row(s). Note: add GOOGLE_SHEET_URL in your Vercel Environment Variables so this stays saved permanently.`
+            : `Connected Google Sheet! Found ${data.approvedCount} row(s) marked "Yes" in the Approved column.`
           : 'Disconnected Google Sheet.'
       );
     } catch (err) {
